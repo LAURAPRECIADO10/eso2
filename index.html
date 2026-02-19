@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Reporte Académico</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>📊 Sistema Académico – Análisis de Rendimiento</h1>
+
+    <!-- FORMULARIO -->
+    <section>
+        <input type="text" id="nombre" placeholder="Nombre del estudiante">
+        <input type="number" id="nota" placeholder="Nota (0 - 5)" step="0.1">
+        <button onclick="agregarEstudiante()">Agregar</button>
+    </section>
+
+    <!-- TABLA -->
+    <section>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Nota</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody id="tablaEstudiantes"></tbody>
+        </table>
+    </section>
+
+    <!-- ESTADÍSTICAS -->
+    <section>
+        <p>Promedio: <span id="promedio">0</span></p>
+        <p>Aprobados: <span id="aprobados">0</span></p>
+        <p>Reprobados: <span id="reprobados">0</span></p>
+        <p>Mejor Nota: <span id="mejorNota">0</span></p>
+        <p>Porcentaje de Aprobación: <span id="porcentaje">0</span>%</p>
+    </section>
+
+    <!-- GRÁFICA -->
+    <section>
+        <h2>Estadística Visual</h2>
+        <canvas id="grafica"></canvas>
+    </section>
+
+    <!-- Librería Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
